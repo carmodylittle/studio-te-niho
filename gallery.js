@@ -1,24 +1,13 @@
-window.STN = {
-
-  functional: [
-    "images/beige_bowl.jpg",
-    "images/beige_on_black.jpg",
-    "images/blue.jpg",
-    "images/breen.jpg",
-    "images/img_9126.jpg",
-    "images/img_9192.jpg",
-    "images/multi_vase.jpg",
+{
+  "hero": "/images/hero.jpg",
+  "about": "/images/about.jpg",
+  "functional": [
+    { "image": "/images/Beige_bowl.jpg" }
   ],
-
-  sculptural: [
-    "images/hero.jpg",
-    "images/black_fin_vase.jpg",
-    "images/og_spike.jpg",
-    "images/img_9354.jpg",
-    "images/green_vase.jpg",
-    "images/img_9179.jpg",
-    "images/img_9780.jpg",
-    "images/about.jpg",
-  ],
-
-};
+  "sculptural": [
+    { "image": "/images/black_fin_vase.jpg" },
+    { "image": "/images/multi_vase.jpg" },
+    { "image": "/images/hero.jpg" },
+    { "image": "/images/og_spike.jpg" }
+  ]
+}
