@@ -1,0 +1,12 @@
+{
+  "hero": "/images/hero.jpg",
+  "about": "/images/about.JPG",
+  "functional": [
+    { "image": "/images/Beige_bowl.jpg" }
+  ],
+  "sculptural": [
+    { "image": "/images/Black_fin_vase.jpg" },
+    { "image": "/images/Multi_vase.JPG" },
+    { "image": "/images/OG_Spike.JPG" }
+  ]
+}
