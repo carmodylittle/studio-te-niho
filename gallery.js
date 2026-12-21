@@ -17,6 +17,8 @@ window.STN = {
     "images/Green_Vase.jpg",
     "images/IMG_9179.jpg",
     "images/IMG_9780.jpg",
+  "images/about.jpg",
+  "images/hero.jpg",
   ],
 
 };
