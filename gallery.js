@@ -7,9 +7,11 @@ window.STN = {
   ],
 
   sculptural: [
-    "images/Beige_bowl.jpg",
     "images/Black_fin_vase.jpg",
     "images/sculptural-3.jpg",
+    "images/Beige vase.jpg",
+    "images/Beige vase.jpg",
+    "images/Beige vase.jpg",
     "images/Beige vase.jpg",
   ],
 
