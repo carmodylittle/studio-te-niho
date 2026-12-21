@@ -2,11 +2,13 @@
   "hero": "/images/hero.jpg",
   "about": "/images/about.jpg",
   "functional": [
-    { "image": "/images/beige_bowl.jpg" }
+    {
+      "image": "/images/Beige_bowl.jpg"
+    }
   ],
   "sculptural": [
-    { "image": "/images/black_fin_vase.jpg" },
-    { "image": "/images/multi_vase.jpg" },
-    { "image": "/images/og_spike.jpg" }
+    {
+      "image": "/images/OG_Spike Large.jpeg"
+    }
   ]
 }
