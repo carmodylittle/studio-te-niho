@@ -4,11 +4,26 @@
   "functional": [
     {
       "image": "/images/Beige_bowl.jpg"
+    },
+    {
+      "image": "/images/Spike espresso.jpg"
+    },
+    {
+      "image": "/images/Multi_vase.JPG"
     }
   ],
   "sculptural": [
     {
       "image": "/images/OG_Spike Large.jpeg"
+    },
+    {
+      "image": "/images/Black_fin_vase.jpg"
+    },
+    {
+      "image": "/images/flame.jpg  Large.jpeg"
+    },
+    {
+      "image": "/images/Beige vase.jpg"
     }
   ]
 }
