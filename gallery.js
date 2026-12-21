@@ -5,7 +5,7 @@ window.STN = {
     "images/Beige_on_black.jpg",
     "images/Blue.jpg",
     "images/Green.jpg",
-    "images/IMG_9126.jpg"
+    "images/IMG_9126.jpg",
     "images/IMG_9192.jpg",
     "images/Multi_vase.jpg",
   ],
