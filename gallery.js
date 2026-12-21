@@ -11,6 +11,7 @@ window.STN = {
   ],
 
   sculptural: [
+    "images/Beige vase.jpg",
     "images/Black_fin_vase.jpg",
     "images/OG_Spike.jpg",
     "images/IMG_9354.jpg",
