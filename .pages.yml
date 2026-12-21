@@ -1,0 +1,44 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: gallery
+    label: Gallery & photos
+    type: file
+    path: data/gallery.json
+    fields:
+      - name: hero
+        label: Main (hero) photo
+        type: image
+      - name: about
+        label: Bio portrait (about)
+        type: image
+      - name: functional
+        label: Functional work
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: link
+            label: Etsy link (optional)
+            type: string
+          - name: price
+            label: Price shown on hover (optional)
+            type: string
+      - name: sculptural
+        label: Sculptural pieces
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: link
+            label: Etsy link (optional)
+            type: string
+          - name: price
+            label: Price shown on hover (optional)
+            type: string
