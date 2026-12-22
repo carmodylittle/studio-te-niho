@@ -19,7 +19,7 @@
       <p class="hero-eyebrow">Ceramics &amp; Homeware · Berlin</p>
       <h1 class="wordmark">Studio Te Niho</h1>
       <div class="hero-rule"><span class="niho"><svg viewBox="0 0 64 58" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;height:100%;display:block"><path d="M5 11 H59 L32 54 Z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M14 25 H50" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span></div>
-      <p class="hero-tag">Handmade stoneware — sculptural vases, spiked mugs and everyday bowls. Clean and considered, but never quite tame.</p>
+      <p class="hero-tag" id="hero-tag">Handmade stoneware — sculptural vases, spiked mugs and everyday bowls. Clean and considered, but never quite tame.</p>
       <div class="hero-links"><a class="lnk-d" href="https://www.etsy.com/de-en/shop/StudioTeNiho" target="_blank" rel="noopener">Shop on Etsy</a><a class="lnk-d" href="https://www.instagram.com/studioteniho" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <img class="hero-img" id="hero-img" src="images/hero.jpg" alt="">
@@ -27,27 +27,27 @@
 <section id="about" class="ruled"><div class="wrap"><div class="about-grid">
     <div class="about-copy">
       <p class="eyebrow">The Maker</p>
-      <h2 class="s-head">Carmody Little</h2>
-      <p>Studio Te Niho is a ceramics and homeware brand by Māori maker Carmody Little, raised in Aotearoa New Zealand and now based in Berlin. Carmody started making ceramics in 2022 as a way to find community after moving to Berlin from New Zealand. What began as a way to meet people became a practice of its own. He’s self-taught and draws on modernism, the natural world, his Māori culture and the flowing, nature-grown architecture of Tolkien’s universe — making forms that are clean and considered, but never quite tame.</p><p>Te Niho means “the tooth” in te reo Māori, a nod to the spikes and points that run through the work. Each piece is handmade in stoneware, from sculptural vases to spiked mugs and everyday bowls. They’re made to be used, held and noticed: functional forms with a point of interest, and often more than one.</p>
+      <h2 class="s-head" id="about-heading">Carmody Little</h2>
+      <div id="about-text"><p>Studio Te Niho is a ceramics and homeware brand by Māori maker Carmody Little, raised in Aotearoa New Zealand and now based in Berlin. Carmody started making ceramics in 2022 as a way to find community after moving to Berlin from New Zealand. What began as a way to meet people became a practice of its own. He’s self-taught and draws on modernism, the natural world, his Māori culture and the flowing, nature-grown architecture of Tolkien’s universe — making forms that are clean and considered, but never quite tame.</p><p>Te Niho means “the tooth” in te reo Māori, a nod to the spikes and points that run through the work. Each piece is handmade in stoneware, from sculptural vases to spiked mugs and everyday bowls. They’re made to be used, held and noticed: functional forms with a point of interest, and often more than one.</p></div>
     </div>
     <div class="about-ph"><img id="about-img" src="images/about.jpg" alt=""></div>
   </div></div></section>
 <section id="work" class="ruled"><div class="wrap">
     <p class="eyebrow">For every day</p>
-    <h2 class="s-head">Functional work</h2>
-    <div class="s-intro"><p>Spiked mugs, cups and everyday bowls — made to be used, held and noticed.</p></div>
+    <h2 class="s-head" id="work-heading">Functional work</h2>
+    <div class="s-intro"><p id="work-intro">Spiked mugs, cups and everyday bowls — made to be used, held and noticed.</p></div>
     <div class="gal" id="work-gallery"></div>
   </div></section>
 <section id="sculptural" class="ruled"><div class="wrap">
     <p class="eyebrow">One-off</p>
-    <h2 class="s-head">Sculptural pieces</h2>
-    <div class="s-intro"><p>Sculptural vases and one-off spiked forms — functional forms with a point of interest, and often more than one.</p></div>
+    <h2 class="s-head" id="sculptural-heading">Sculptural pieces</h2>
+    <div class="s-intro"><p id="sculptural-intro">Sculptural vases and one-off spiked forms — functional forms with a point of interest, and often more than one.</p></div>
     <div class="gal" id="sculptural-gallery"></div>
   </div></section>
 <section id="find" class="ruled find"><div class="wrap">
     <p class="eyebrow">Where to buy</p>
-    <h2 class="s-head">Find the work</h2>
-    <div class="s-intro"><p><strong>Online shop &amp; digital previews</strong></p><p>The online shop lives on Etsy. To see and claim new pieces first, follow along on Instagram.</p><p><strong>In person — Berlin</strong></p><p>Come see the work in real life. I am proud to be part of the artist collective at Keramikatelier in der alten Fleischerei, located at Chodowieckistraße 12/1, 10405 Berlin.</p></div>
+    <h2 class="s-head" id="find-heading">Find the work</h2>
+    <div class="s-intro"><p><strong>Online shop &amp; digital previews</strong></p><p id="find-online">The online shop lives on Etsy. To see and claim new pieces first, follow along on Instagram.</p><p><strong>In person — Berlin</strong></p><p id="find-inperson">Come see the work in real life. I am proud to be part of the artist collective at Keramikatelier in der alten Fleischerei, located at Chodowieckistraße 12, 10405 Berlin.</p></div>
     <div class="links"><a class="lnk" href="https://www.etsy.com/de-en/shop/StudioTeNiho" target="_blank" rel="noopener">Shop on Etsy</a><a class="lnk" href="https://www.instagram.com/studioteniho" target="_blank" rel="noopener">Instagram</a></div>
   </div></section>
 <footer class="site"><div class="wrap foot">
@@ -88,6 +88,21 @@
     render("work-gallery",G.functional);
     render("sculptural-gallery",G.sculptural);
   }).catch(function(){ render("work-gallery",[]); render("sculptural-gallery",[]); });
+  function setText(id,val){var el=document.getElementById(id); if(el&&val!=null&&val!=="")el.textContent=val;}
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+  fetch("data/content.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(C){
+    setText("hero-tag",C.heroTagline);
+    setText("about-heading",C.aboutHeading);
+    var at=document.getElementById("about-text");
+    if(at&&C.aboutText){at.innerHTML=String(C.aboutText).split(/\n\s*\n/).map(function(p){return "<p>"+esc(p.trim()).replace(/\n/g,"<br>")+"</p>";}).join("");}
+    setText("work-heading",C.workHeading);
+    setText("work-intro",C.workIntro);
+    setText("sculptural-heading",C.sculpturalHeading);
+    setText("sculptural-intro",C.sculpturalIntro);
+    setText("find-heading",C.findHeading);
+    setText("find-online",C.findOnline);
+    setText("find-inperson",C.findInPerson);
+  }).catch(function(){});
 })();
 </script>
 </body>
