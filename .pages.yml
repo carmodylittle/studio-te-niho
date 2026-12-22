@@ -42,3 +42,39 @@ content:
           - name: price
             label: Price shown on hover (optional)
             type: string
+
+  - name: text
+    label: Page text
+    type: file
+    path: data/content.json
+    fields:
+      - name: heroTagline
+        label: Hero tagline (under the logo)
+        type: text
+      - name: aboutHeading
+        label: "About — heading"
+        type: string
+      - name: aboutText
+        label: "About — bio (leave a blank line to start a new paragraph)"
+        type: text
+      - name: workHeading
+        label: "Functional — heading"
+        type: string
+      - name: workIntro
+        label: "Functional — intro line"
+        type: text
+      - name: sculpturalHeading
+        label: "Sculptural — heading"
+        type: string
+      - name: sculpturalIntro
+        label: "Sculptural — intro line"
+        type: text
+      - name: findHeading
+        label: "Find the work — heading"
+        type: string
+      - name: findOnline
+        label: "Find — online shop text"
+        type: text
+      - name: findInPerson
+        label: "Find — in person text"
+        type: text
