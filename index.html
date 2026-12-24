@@ -88,6 +88,15 @@
   }).catch(function(){ render("work-gallery",[]); render("sculptural-gallery",[]); });
   function setText(id,val){var el=document.getElementById(id); if(el&&val!=null&&val!=="")el.textContent=val;}
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+  function linkify(id,val){
+    var el=document.getElementById(id); if(!el||val==null||val==="")return;
+    var s=esc(val);
+    s=s.replace(/([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g,'<a href="mailto:$1">$1</a>');
+    s=s.replace(/\bInstagram\b/g,'<a href="https://www.instagram.com/studioteniho" target="_blank" rel="noopener">Instagram</a>');
+    s=s.replace(/\bEtsy\b/g,'<a href="https://www.etsy.com/de-en/shop/StudioTeNiho" target="_blank" rel="noopener">Etsy</a>');
+    s=s.replace(/\bWhatsApp\b/gi,'<a href="https://wa.me/4915901353763" target="_blank" rel="noopener">WhatsApp</a>');
+    el.innerHTML=s;
+  }
   fetch("data/content.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(C){
     setText("hero-tag",C.heroTagline);
     setText("about-heading",C.aboutHeading);
@@ -97,8 +106,8 @@
     setText("work-intro",C.workIntro);
     setText("sculptural-heading",C.sculpturalHeading);
     setText("sculptural-intro",C.sculpturalIntro);
-    setText("find-online",C.findOnline);
-    setText("find-inperson",C.findInPerson);
+    linkify("find-online",C.findOnline);
+    linkify("find-inperson",C.findInPerson);
   }).catch(function(){});
 })();
 </script>
