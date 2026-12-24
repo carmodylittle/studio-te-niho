@@ -28,7 +28,7 @@ p{margin:0 0 12px}
 .price{font-size:20px;font-weight:600;margin-bottom:2px}
 .soft{color:var(--soft)}
 .btns{display:grid;gap:12px;margin:22px 0 28px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 18px;border-radius:999px;font-weight:600;font-size:18px;text-decoration:none;border:1.5px solid var(--cream)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 18px;border-radius:999px;font-weight:600;font-size:18px;text-decoration:none;border:1.5px solid var(--cream);background:var(--cream);color:#1b1613}
 .btn.main{background:var(--cream);color:#1b1613}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 img{display:block;width:100%;height:auto;border-radius:4px}
@@ -37,10 +37,10 @@ dl{margin:0} dt{font-weight:600;padding-top:14px;border-top:1px solid var(--line
 footer{margin-top:44px;padding-top:20px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 20px} footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:560px){.btns{grid-template-columns:1fr 1fr}}
-</style>
+.btn:hover{transform:scale(1.03)}.sitenav{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;margin-top:12px}.sitenav a{font:600 13px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;text-transform:lowercase;color:var(--soft);text-decoration:none;min-height:34px;display:inline-flex;align-items:center;transition:transform .18s ease,color .2s ease}.sitenav a:hover{color:var(--ink);transform:scale(1.06)}.brand,footer a,.contact a{transition:transform .18s ease,color .2s ease}main a:not(.btn){display:inline-block;transition:transform .18s ease,color .2s ease}.btn,.addr{transition:transform .18s ease,color .2s ease}.brand:hover,footer a:hover,.contact a:hover,main a:not(.btn):hover,.addr:hover{transform:scale(1.04)}</style>
 </head>
 <body>
-<header><a class="brand" href="/"><svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true"><path d="M2 2h20L12 20zM6.5 9h11" fill="none" stroke="#c9975b" stroke-width="1.6"/></svg>STUDIO TE NIHO</a></header>
+<header><a class="brand" href="/"><svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true"><path d="M2 2h20L12 20zM6.5 9h11" fill="none" stroke="#c9975b" stroke-width="1.6"/></svg>STUDIO TE NIHO</a><nav class="sitenav"><a href="/#about">about</a><a href="/#work">work</a><a href="/lessons">lessons</a><a href="/glazing">glazing</a><a href="/services">services</a></nav></header>
 <main>
 <div class="hero">
 <h1 id="l-title">Pottery lessons</h1>
