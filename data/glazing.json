@@ -1,0 +1,103 @@
+{
+  "title": "Glaze\nexperimentation",
+  "intro": "3 sessions, 5 hours in total. 1 to 4 people.\nBest if you already know the basics.",
+  "priceSharedAmount": "€150 per person",
+  "priceSharedLabel": "Shared firing",
+  "pricePrivateAmount": "€190",
+  "pricePrivateLabel": "Private firing, with your own temperature and cooling",
+  "locationShort": "Prenzlauer Berg, Berlin",
+  "waButtonText": "Ask on WhatsApp",
+  "emailButtonText": "Ask by email",
+  "waMessage": "Hi Carmody, I'm interested in the glaze experimentation workshop.",
+  "emailSubject": "Glaze experimentation workshop",
+  "heroPhoto": "/images/glaze-hero.jpg",
+  "heroAlt": "Eight round glaze tests in blue, green, honey and dark brown",
+  "introText": "Have you ever wanted to make your own glaze? Or try a technique or firing range your community studio doesn't offer? Bring your bisque-fired pieces and test two glaze recipes of your choice.",
+  "howHeading": "How it works",
+  "days": [
+    {
+      "title": "Day 1: Mix (2 hours)",
+      "text": "We review your recipes, write down what we expect, and mix them. The glazes rest overnight."
+    },
+    {
+      "title": "Day 2: Glaze and load (2 hours)",
+      "text": "You glaze your tiles and pieces. We record where everything goes and load the kiln, with a control tile on every shelf."
+    },
+    {
+      "title": "Day 3: Results (1 hour)",
+      "text": "A few days later we unload the kiln, compare results by placement and application, and document what we found."
+    }
+  ],
+  "includedHeading": "What's included",
+  "included": [
+    "Two glazes, 200 ml each, enough for a set of test tiles and a small piece",
+    "Raw materials, test tiles and protective equipment",
+    "One glaze firing, up to 1260°C"
+  ],
+  "galleryCaption": "Some of my own glaze tests.",
+  "gallery": [
+    {
+      "image": "/images/glaze-tile-1.jpg",
+      "caption": "",
+      "alt": "Test tile with a cream glaze and brown speckles"
+    },
+    {
+      "image": "/images/glaze-tile-2.jpg",
+      "caption": "",
+      "alt": "Test tile with a pale glaze showing fine crackle lines"
+    },
+    {
+      "image": "/images/glaze-tile-3.jpg",
+      "caption": "",
+      "alt": "Test tile with a green glaze turning amber on the ridges"
+    },
+    {
+      "image": "/images/glaze-tile-4.jpg",
+      "caption": "",
+      "alt": "Test tile with a pale blue glaze turning honey on the ridges"
+    }
+  ],
+  "forYouHeading": "Is this for you?",
+  "forYouText": "This is a self-paced workshop, not a glaze chemistry course. I'm a self-taught maker who mixes my own glazes, and we'll test and learn together. If you want to master glaze chemistry, a specialist course will suit you better.",
+  "bookHeading": "How to book",
+  "bookIntro": "At least 2 weeks before, send me:",
+  "bookList": [
+    "Your two recipes",
+    "Your clay body and its firing range",
+    "The temperature and cooling you need"
+  ],
+  "bookNote": "If someone else needs the same firing, I'll offer you a shared date. If not, you can book a private one.",
+  "whereHeading": "Where",
+  "faqHeading": "Good to know",
+  "faq": [
+    {
+      "question": "What language is the workshop in?",
+      "answer": "English."
+    },
+    {
+      "question": "Can I use any recipe?",
+      "answer": "It has to suit the firing temperature for your date. I may turn down some materials for safety."
+    },
+    {
+      "question": "Who else is in the kiln?",
+      "answer": "In a shared firing, up to 3 other people. I may also add tests of my own that suit the same firing."
+    },
+    {
+      "question": "Are the results guaranteed?",
+      "answer": "No. Glazes can run, crack or change colour. Your pieces are fired at your own risk, so don't bring anything you can't replace."
+    },
+    {
+      "question": "What if my glaze runs?",
+      "answer": "All tests are fired on catch tiles. If a glaze still damages a kiln shelf, I'll charge for cleaning or replacing it."
+    },
+    {
+      "question": "Can I eat or drink from my pieces?",
+      "answer": "Not unless the glaze has been lab tested. Treat them as decorative."
+    },
+    {
+      "question": "I'm new to pottery. Where do I start?",
+      "answer": "With a [pottery lesson](/lessons)."
+    }
+  ],
+  "planHeading": "Plan your test"
+}
