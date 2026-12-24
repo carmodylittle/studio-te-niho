@@ -311,3 +311,64 @@ content:
       - name: bookHeading
         label: "'Book a lesson' - heading"
         type: string
+
+  - name: services
+    label: Services page (kiln firing)
+    type: file
+    path: data/services.json
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: intro
+        label: Intro
+        type: text
+      - name: price
+        label: "Price (e.g. EUR 5 per kg)"
+        type: string
+      - name: priceNote
+        label: Price note
+        type: text
+      - name: locationShort
+        label: "Location (hero link text)"
+        type: string
+      - name: tempsHeading
+        label: "'Firing temperatures' - heading"
+        type: string
+      - name: tempsText
+        label: "'Firing temperatures' - text"
+        type: text
+      - name: formHeading
+        label: "'Book a firing' - heading"
+        type: string
+      - name: formNote
+        label: "'Book a firing' - note"
+        type: text
+      - name: waButtonText
+        label: "Button text - WhatsApp"
+        type: string
+      - name: emailButtonText
+        label: "Button text - email"
+        type: string
+      - name: emailSubject
+        label: "Email subject"
+        type: string
+      - name: agreeText
+        label: "Confirmation checkbox text"
+        type: text
+      - name: payHeading
+        label: "'Payment' - heading"
+        type: string
+      - name: payLines
+        label: "Payment lines (add / remove / reorder)"
+        type: string
+        list: true
+      - name: collectionHeading
+        label: "'Drop-off & collection' - heading"
+        type: string
+      - name: collectionText
+        label: "'Drop-off & collection' - text"
+        type: text
+      - name: largeFiringNote
+        label: "Large firing note"
+        type: text
