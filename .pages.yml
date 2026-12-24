@@ -52,29 +52,262 @@ content:
         label: Hero tagline (under the logo)
         type: text
       - name: aboutHeading
-        label: "About — heading"
+        label: "About - heading"
         type: string
       - name: aboutText
-        label: "About — bio (leave a blank line to start a new paragraph)"
+        label: "About - bio (leave a blank line to start a new paragraph)"
         type: text
       - name: workHeading
-        label: "Functional — heading"
+        label: "Functional - heading"
         type: string
       - name: workIntro
-        label: "Functional — intro line"
+        label: "Functional - intro line"
         type: text
       - name: sculpturalHeading
-        label: "Sculptural — heading"
+        label: "Sculptural - heading"
         type: string
       - name: sculpturalIntro
-        label: "Sculptural — intro line"
+        label: "Sculptural - intro line"
         type: text
       - name: findHeading
-        label: "Find the work — heading"
+        label: "Find the work - heading"
         type: string
       - name: findOnline
-        label: "Find — online shop text"
+        label: "Find - online shop text"
         type: text
       - name: findInPerson
-        label: "Find — in person text"
+        label: "Find - in person text"
         type: text
+
+  - name: contact
+    label: Contact details (shared by Lessons & Glazing)
+    type: file
+    path: data/contact.json
+    fields:
+      - name: whatsappNumber
+        label: "WhatsApp number - digits only (e.g. 4915901353763)"
+        type: string
+      - name: whatsappDisplay
+        label: "WhatsApp number - as shown (e.g. +49 159 01353763)"
+        type: string
+      - name: email
+        label: Booking email
+        type: string
+      - name: mapsUrl
+        label: Google Maps link
+        type: string
+      - name: studioName
+        label: Studio name
+        type: string
+      - name: studioAddress
+        label: Studio address
+        type: string
+
+  - name: glazing
+    label: Glazing page
+    type: file
+    path: data/glazing.json
+    fields:
+      - name: title
+        label: "Title (press Enter for a line break)"
+        type: text
+      - name: intro
+        label: "Intro (press Enter for a line break)"
+        type: text
+      - name: priceSharedAmount
+        label: "Shared firing - price"
+        type: string
+      - name: priceSharedLabel
+        label: "Shared firing - label"
+        type: string
+      - name: pricePrivateAmount
+        label: "Private firing - price"
+        type: string
+      - name: pricePrivateLabel
+        label: "Private firing - label"
+        type: string
+      - name: locationShort
+        label: "Location (hero link text)"
+        type: string
+      - name: waButtonText
+        label: "Button text - WhatsApp"
+        type: string
+      - name: emailButtonText
+        label: "Button text - email"
+        type: string
+      - name: waMessage
+        label: "Pre-written WhatsApp message"
+        type: text
+      - name: emailSubject
+        label: "Email subject"
+        type: string
+      - name: heroPhoto
+        label: Main photo
+        type: image
+      - name: heroAlt
+        label: "Main photo - description (alt text)"
+        type: string
+      - name: introText
+        label: "Intro paragraph (under the main photo)"
+        type: text
+      - name: howHeading
+        label: "'How it works' - heading"
+        type: string
+      - name: days
+        label: "Plan (Day 1 / Day 2 / Day 3) - add / remove / reorder"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Day heading
+            type: string
+          - name: text
+            label: Day text
+            type: text
+      - name: includedHeading
+        label: "'What's included' - heading"
+        type: string
+      - name: included
+        label: "'What's included' - items (add / remove / reorder)"
+        type: string
+        list: true
+      - name: galleryCaption
+        label: "Photo grid - caption under the photos"
+        type: string
+      - name: gallery
+        label: "Photos (add / remove / drag to reorder)"
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: caption
+            label: "Caption (optional, shown under this photo)"
+            type: string
+          - name: alt
+            label: "Short description (alt text)"
+            type: string
+      - name: forYouHeading
+        label: "'Is this for you?' - heading"
+        type: string
+      - name: forYouText
+        label: "'Is this for you?' - text"
+        type: text
+      - name: bookHeading
+        label: "'How to book' - heading"
+        type: string
+      - name: bookIntro
+        label: "'How to book' - intro line"
+        type: text
+      - name: bookList
+        label: "'How to book' - items (add / remove / reorder)"
+        type: string
+        list: true
+      - name: bookNote
+        label: "'How to book' - note"
+        type: text
+      - name: whereHeading
+        label: "'Where' - heading"
+        type: string
+      - name: faqHeading
+        label: "'Good to know' - heading"
+        type: string
+      - name: faq
+        label: "Good to know (add / remove / drag to reorder)"
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Question
+            type: string
+          - name: answer
+            label: "Answer (blank line = new paragraph; '- ' = bullet; **bold**; [text](link))"
+            type: text
+      - name: planHeading
+        label: "'Plan your test' - heading"
+        type: string
+
+  - name: lessons
+    label: Lesson pages
+    type: collection
+    path: data/lessons
+    filename: '{fields.slug}.json'
+    view:
+      fields: [title, price]
+    fields:
+      - name: slug
+        label: "Page address word (lowercase, no spaces - must match the folder name)"
+        type: string
+        pattern: '^[a-z0-9-]+$'
+      - name: title
+        label: Page title
+        type: string
+      - name: price
+        label: Price
+        type: string
+      - name: length
+        label: Length
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+      - name: locationShort
+        label: "Location (hero link text)"
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+      - name: photoAlt
+        label: "Photo description (alt text)"
+        type: string
+      - name: whatHeading
+        label: "'What you''ll do' - heading"
+        type: string
+      - name: whatText
+        label: "'What you''ll do' - text"
+        type: text
+      - name: levels
+        label: "Levels - add / remove / reorder"
+        type: object
+        list: true
+        fields:
+          - name: term
+            label: Level
+            type: string
+          - name: desc
+            label: Description
+            type: text
+      - name: includedHeading
+        label: "'What's included' - heading"
+        type: string
+      - name: included
+        label: "'What's included' - items"
+        type: string
+        list: true
+      - name: includedNote
+        label: "'What's included' - note"
+        type: text
+      - name: whenHeading
+        label: "'When and where' - heading"
+        type: string
+      - name: whenText
+        label: "'When and where' - text"
+        type: text
+      - name: faqHeading
+        label: "'Good to know' - heading"
+        type: string
+      - name: faq
+        label: "Good to know - add / remove / reorder"
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Question
+            type: string
+          - name: answer
+            label: "Answer (blank line = new paragraph; '- ' = bullet; **bold**)"
+            type: text
+      - name: bookHeading
+        label: "'Book a lesson' - heading"
+        type: string
