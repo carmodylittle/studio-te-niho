@@ -369,21 +369,6 @@ content:
       - name: collectionText
         label: "'Drop-off & collection' - text"
         type: text
-      - name: hireHeading
-        label: "'Hire the whole kiln' - heading"
-        type: string
-      - name: hireIntro
-        label: "'Hire the whole kiln' - intro"
-        type: text
-      - name: hireBisque
-        label: "Whole kiln - bisque price line"
-        type: string
-      - name: hireGlaze
-        label: "Whole kiln - glaze price line"
-        type: string
-      - name: hireNote
-        label: "Whole kiln - note (temps / drop-off / shelves)"
-        type: text
-      - name: hireCta
-        label: "Whole kiln - how to book"
+      - name: largeFiringNote
+        label: "Large firing note"
         type: text
