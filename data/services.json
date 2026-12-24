@@ -1,0 +1,30 @@
+{
+  "title": "Kiln firing & rental",
+  "intro": "Bisque and glaze firings for other makers in Berlin — pay per kilo, or hire the whole kiln for larger batches. Bring your work and I'll fire it in the next available load.",
+  "price": "€5 per kg",
+  "priceNote": "Minimum €5. Example: 3 kg × €5 = €15. Weigh your work at home, or use the scale in the studio.",
+  "locationShort": "Prenzlauer Berg, Berlin",
+  "tempsHeading": "Firing temperatures",
+  "tempsText": "Bisque 900°C · Glaze 1220°C. Bisque and glaze are booked separately, and your work goes in the next available firing. Clay and glazes must be rated for these temperatures.",
+  "formHeading": "Book a firing",
+  "formNote": "One form per firing. Fill it in below, then send it by WhatsApp or email.",
+  "waButtonText": "Send on WhatsApp",
+  "emailButtonText": "Send by email",
+  "emailSubject": "Kiln firing booking",
+  "agreeText": "The weight above is accurate. Bisque work is bone dry and glazed pieces have clean, unglazed bases. I understand work is fired at my own risk and I'll cover any damage to the kiln from glaze runs.",
+  "payHeading": "Payment",
+  "payLines": [
+    "Due on collection, by bank transfer.",
+    "Revolut · Carmody Little",
+    "IBAN: DE55 1001 0178 6948 8254 35",
+    "Reference: your name + drop-off date"
+  ],
+  "collectionHeading": "Drop-off & collection",
+  "collectionText": "Please collect within two weeks of being notified.",
+  "hireHeading": "Hire the whole kiln",
+  "hireIntro": "Firing a larger batch? You can book the whole kiln to yourself. I load and unload it myself, so loading is included in the price.",
+  "hireBisque": "Bisque (to 900°C) — €30 per firing",
+  "hireGlaze": "Glaze (to 1220°C) — €35 per firing",
+  "hireNote": "Other temperatures on request. Drop-off is Mondays and Tuesdays. Damaged kiln shelves are charged for cleaning or replacement.",
+  "hireCta": "To hire the whole kiln, send me a message with your dates and what you're firing, and I'll confirm."
+}
