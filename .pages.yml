@@ -69,14 +69,11 @@ content:
       - name: sculpturalIntro
         label: "Sculptural - intro line"
         type: text
-      - name: findHeading
-        label: "Find the work - heading"
-        type: string
       - name: findOnline
-        label: "Find - online shop text"
+        label: "Where to buy - online shop text"
         type: text
       - name: findInPerson
-        label: "Find - in person text"
+        label: "Where to buy - in person text"
         type: text
 
   - name: contact
@@ -369,6 +366,64 @@ content:
       - name: collectionText
         label: "'Drop-off & collection' - text"
         type: text
-      - name: largeFiringNote
-        label: "Large firing note"
+      - name: hireHeading
+        label: "'Hire the whole kiln' - heading"
+        type: string
+      - name: hireIntro
+        label: "'Hire the whole kiln' - intro"
         type: text
+      - name: hireBisque
+        label: "Whole kiln - bisque price line"
+        type: string
+      - name: hireGlaze
+        label: "Whole kiln - glaze price line"
+        type: string
+      - name: hireNote
+        label: "Whole kiln - note (temps / drop-off / shelves)"
+        type: text
+      - name: hireCta
+        label: "Whole kiln - how to book"
+        type: text
+
+  - name: privacy
+    label: "Privacy & booking terms"
+    type: file
+    path: data/privacy.json
+    fields:
+      - name: title
+        label: "Page title (English)"
+        type: string
+      - name: titleDe
+        label: "Page title (German)"
+        type: string
+      - name: updated
+        label: "Last updated (e.g. December 2026)"
+        type: string
+      - name: intro
+        label: "'In short' summary box"
+        type: text
+        description: "Formatting - use **bold**, [text](link), a line starting with - for a bullet, > for small print, | for an address box line, and a blank line for a new paragraph."
+      - name: sectionsEn
+        label: "Sections - English (add / remove / reorder)"
+        type: object
+        list: true
+        fields:
+          - name: heading
+            label: "Heading"
+            type: string
+          - name: body
+            label: "Body"
+            type: text
+            description: "Formatting - **bold**, [text](link), - for a bullet, > for small print, | for an address box line, blank line for a new paragraph."
+      - name: sectionsDe
+        label: "Sections - German / Abschnitte"
+        type: object
+        list: true
+        fields:
+          - name: heading
+            label: "Heading"
+            type: string
+          - name: body
+            label: "Body"
+            type: text
+            description: "Formatting - **bold**, [text](link), - for a bullet, > for small print, | for an address box line, blank line for a new paragraph."
