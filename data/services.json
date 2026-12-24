@@ -23,8 +23,10 @@
   "collectionText": "Please collect within two weeks of being notified.",
   "hireHeading": "Hire the whole kiln",
   "hireIntro": "Firing a larger batch? You can book the whole kiln to yourself. I load and unload it myself, so loading is included in the price.",
-  "hireBisque": "Bisque (to 900°C) — €30 per firing",
-  "hireGlaze": "Glaze (to 1220°C) — €35 per firing",
+  "hireBisqueAmt": "€30",
+  "hireBisqueLbl": "Bisque · to 900°C",
+  "hireGlazeAmt": "€35",
+  "hireGlazeLbl": "Glaze · to 1220°C",
   "hireNote": "Other temperatures on request. Drop-off is Mondays and Tuesdays. Damaged kiln shelves are charged for cleaning or replacement.",
   "hireCta": "To hire the whole kiln, send me a message with your dates and what you're firing, and I'll confirm."
 }
